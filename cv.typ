@@ -244,6 +244,7 @@ grid(
 
 #section[Invited Talks]
 
+#talk[2026][From IR to UV: Learning One-Loop Matching in Reverse][_Scattering Amplitude with AI \@ KIAS_][Seoul, Korea]
 #talk[2026][Can one see the mass of a PBH?][_Seminar \@ Bielefeld University_][Bielefeld, Germany]
 #talk[2026][Can you trust your neural sampler?][_ITP Seminar \@ Heidelberg University_][Heidelberg, Germany]
 #talk[2026][Can you trust your neural sampler?][_CCP2026 \@ Sejong University_][Seoul, Korea]
