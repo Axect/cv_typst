@@ -114,7 +114,7 @@
     spacing: 0pt,
     text(font: sans, size: 21pt, weight: "bold", fill: accent, tracking: -0.01em)[Tae-Geun Kim-Morgen],
     v(13pt),
-    text(font: sans, size: 9.5pt, fill: muted)[Postdoctoral Researcher #sym.dot.c Publications under Tae-Geun Kim],
+    text(font: sans, size: 9.5pt, fill: muted)[Postdoctoral Research Associate #sym.dot.c Previously published as Tae-Geun Kim],
     v(7pt),
     text(size: 9pt)[
       Fudan University, Shanghai, China #h(0.3em)#text(fill: muted)[#sym.dot.c]#h(0.3em) RIKEN iTHEMS, Wako, Japan
@@ -128,7 +128,7 @@
       #row(fa-icon("envelope", solid: true), link("mailto:tgkim@fudan.edu.cn")[tgkim\@fudan.edu.cn]) \
       #row(fa-icon("github"), link("https://github.com/Axect")[github.com/Axect]) \
       #row(fa-icon("house", solid: true), link("https://axect.github.io/en")[axect.github.io]) \
-      #row(fa-icon("google"), link("https://scholar.google.com/citations?user=Gnat36QAAAAJ")[Google Scholar]) \
+      #link("https://arxiv.org/a/0009-0000-4229-2935")[arXiv] #sym.dot.c #row(fa-icon("google"), link("https://scholar.google.com/citations?user=Gnat36QAAAAJ")[Google Scholar]) \
       #row(fa-icon("orcid"), link("https://orcid.org/0009-0000-4229-2935")[0009-0000-4229-2935])
     ]
   },
@@ -150,7 +150,7 @@ Supervisors: Prof. Guo-Liang Ma (Fudan University) and Prof. Lingxiao Wang (UTok
 
 #section[Education]
 
-#item([*Ph.D. in Theoretical Particle Physics*, _Yonsei University, Seoul, Republic of Korea_], span("Mar. 2017", "Aug. 2025"))[
+#item([*Ph.D. in Physics (theoretical particle physics)*, _Yonsei University, Seoul, Republic of Korea_], span("Mar. 2017", "Aug. 2025"))[
   Thesis: _Intercommunication between Artificial Intelligence and Physics_ (Supervisor: Prof. Seong Chan Park)
 ]
 #item([*B.Sc. in Astronomy*, _Yonsei University, Seoul, Republic of Korea_], span("Mar. 2012", "Feb. 2017"), none)
@@ -163,21 +163,21 @@ Supervisors: Prof. Guo-Liang Ma (Fudan University) and Prof. Lingxiao Wang (UTok
 - Academy Research Fellowship, Yonsei University (2022--2023)
 - Best Oral Presentation Award, KPS 70th Anniversary and 2022 Fall Meeting (2022)
 
-#section[Journal Publications #h(1fr) #text(size: 7.5pt, weight: "regular", fill: muted)[#super[\*] Co-first authors]]
+#section[Journal Publications #h(1fr) #text(size: 7.5pt, weight: "regular", fill: muted)[#super[\*] Co-first authors (J3), alphabetical order with equal standing (J2, J4)]]
 
 #pub(id: "J1")[2026][Peroxide: A Batteries-Included Numerical Computing Library for Rust][*T.-G. Kim*, G. Comitini, J. Grage, B. Joens, M. Schreiber, et al.][#link("https://doi.org/10.21105/joss.10366")[_J. Open Source Software_ *11*, 10366]]
 #pub(id: "J2")[2026][Primordial Black Holes as a Factory of Axions: Extragalactic Photons from Axions][Y. Jho#super[\*], *T.-G. Kim*#super[\*], J.-C. Park#super[\*], S. C. Park#super[\*], Y. Park#super[\*]][#link("https://doi.org/10.1093/ptep/ptag011")[_Prog. Theor. Exp. Phys._ *2026*, 023B07] #h(0.4em) #arxiv("2212.11977")]
 #pub(id: "J3")[2024][Unsupervised sequence-to-sequence learning for automatic signal quality assessment in multi-channel electrical impedance-based hemodynamic monitoring][C. M. Hyun#super[\*], *T.-G. Kim*#super[\*], K. Lee][#link("https://doi.org/10.1016/j.cmpb.2024.108079")[_Comput. Methods Programs Biomed._ *247*, 108079] #h(0.4em) #arxiv("2305.09368")]
 #pub(id: "J4")[2023][Missing information search with deep learning for mass estimation][K. Ban#super[\*], D. W. Kang#super[\*], *T.-G. Kim*#super[\*], S. C. Park#super[\*], Y. Park#super[\*]][#link("https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.5.043186")[_Phys. Rev. Research_ *5*, 043186] #h(0.4em) #arxiv("2212.12836")]
 
-#section[Preprints and Manuscripts in Preparation]
+#section[Preprints and Manuscripts in Preparation #h(1fr) #text(size: 7.5pt, weight: "regular", fill: muted)[#super[\*] Co-first authors]]
 
-#pub(id: "P1")[2026][Interaction Geometry and Hidden Bias in Learning Equilibrium States][*T.-G. Kim-Morgen*, L. Wang, G.-L. Ma #h(0.5em) _In preparation_][]
+#pub(id: "P1")[2026][Geometric Memory Thresholds and Hidden Bias in Learning Equilibrium States][*T.-G. Kim-Morgen*, L. Wang, G.-L. Ma][#arxiv("2612.40083")]
 #pub(id: "P2")[2026][A Unified Mass Function for Primordial Black Holes and Its Evolution under Hawking Evaporation][*T.-G. Kim-Morgen*, J. Park, M. G. Park, Y. Park, H. Jung, S. C. Park #h(0.5em) _In preparation_][]
 #pub(id: "P3")[2026][What Gamma Rays Can Determine about Primordial Black Hole Mass Distributions][*T.-G. Kim-Morgen*, J. Park, M. G. Park, Y. Park, H. Jung, S. C. Park #h(0.5em) _In preparation_][]
 #pub(id: "P4")[2026][Identifying Ultraviolet Couplings from SMEFT Coefficients][*T.-G. Kim-Morgen*, V. Maura, Á. Pastor-Gutiérrez, L. Wang #h(0.5em) _In preparation_][]
 
-#pub(id: "P5")[2025][Learning Unknown Gravitational Fields for Spacecraft State Estimation: Temporal Hamiltonian Neural Network-based Adaptive Kalman Filtering][T. Kim#super[\*], *T.-G. Kim*#super[\*], A. Girard, I. Kolmanovsky][Second revision under review at _IEEE Trans. Aerosp. Electron. Syst._ #h(0.4em) earlier version #arxiv("2501.18808")]
+#pub(id: "P5")[2025][Learning Unknown Gravitational Fields for Spacecraft State Estimation: Temporal Hamiltonian Neural Network-based Adaptive Kalman Filtering][T. Kim#super[\*], *T.-G. Kim*#super[\*], A. Girard, I. Kolmanovsky][Third revision under review at _IEEE Trans. Aerosp. Electron. Syst._ #h(0.4em) earlier version #arxiv("2501.18808")]
 #pub(id: "P6")[2024][Neural Hamilton: Can A.I. Understand Hamiltonian Mechanics?][*T.-G. Kim*, S. C. Park][#arxiv("2410.20951")]
 #pub(id: "P7")[2024][HyperbolicLR: Epoch insensitive learning rate scheduler][*T.-G. Kim*][#arxiv("2407.15200")]
 
@@ -186,7 +186,12 @@ Supervisors: Prof. Guo-Liang Ma (Fudan University) and Prof. Lingxiao Wang (UTok
 #rec([*Peroxide* #h(0.3em) Rust numerical computing library], span("Sep. 2018", "Present"))[
   #text(size: body-size, fill: black)[Creator and lead maintainer. Linear algebra, numerical analysis, automatic differentiation, special functions, statistics and data frames, with pure-Rust and BLAS/LAPACK backends. Software paper in JOSS [J1].]
 ][
-  #link("https://github.com/Axect/Peroxide")[github.com/Axect/Peroxide] #h(0.6em)·#h(0.6em) 732 GitHub stars #h(0.6em)·#h(0.6em) #link("https://crates.io/crates/peroxide")[1.41M crates.io downloads]
+  #link("https://github.com/Axect/Peroxide")[github.com/Axect/Peroxide] #h(0.6em)·#h(0.6em) 735 GitHub stars #h(0.6em)·#h(0.6em) #link("https://crates.io/crates/peroxide")[1.45M crates.io downloads]
+]
+#rec([*Puruspe* #h(0.3em) Rust special-function library], span("Feb. 2020", "Present"))[
+  #text(size: body-size, fill: black)[Creator and maintainer. Gamma, beta and error functions with their regularized and inverse forms, without external dependencies.]
+][
+  #link("https://github.com/Axect/Puruspe")[github.com/Axect/Puruspe] #h(0.6em)·#h(0.6em) #link("https://crates.io/crates/puruspe")[1.62M crates.io downloads]
 ]
 #rec([*PyTorch Template* #h(0.3em) Reproducible deep-learning experiments], span("Aug. 2024", "Present"))[
   #text(size: body-size, fill: black)[Creator. Configuration-driven PyTorch template with preflight checks, multi-seed runs, checkpoints, Optuna hyperparameter search and run provenance.]
